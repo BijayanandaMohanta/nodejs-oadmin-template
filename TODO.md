@@ -1,0 +1,14 @@
+- [x] Initialize Node.js project with package.json
+- [x] Install dependencies: express, ejs
+- [x] Create app.js with Express setup and routes
+- [x] Create views directory and EJS templates (layout.ejs, header.ejs, footer.ejs, sidebar.ejs, dashboard.ejs, form.ejs)
+- [x] Create public directory for static assets
+- [x] Run the server and test
+- [x] Add dark mode/light mode toggle with cookie storage
+- [x] Install nodemon and express-ejs-layouts for auto-restart and layout support
+- [x] Add authentication page (login.ejs)
+- [x] Update routes for authentication and layout
+- [x] Fix Bootstrap design and sidebar display
+- [x] Improve sidebar design with Bootstrap Icons
+- [x] Make footer sticky at bottom
+- [x] Add Bootstrap Icons CDN

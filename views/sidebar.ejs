@@ -1,0 +1,63 @@
+<nav class="sidebar bg-dark">
+  <div class="container-fluid">
+    <ul class="nav flex-column py-3">
+      <!-- Hamburger Menu for Mobile -->
+      <li class="nav-item mb-0 d-md-none">
+        <a class="nav-link text-white d-flex align-items-center" href="#" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="nav-link-truncate">Menu</span> <i class="bi bi-list ms-auto"></i>
+        </a>
+      </li>
+      <div class="collapse d-md-block" id="mobileMenu">
+        <li class="nav-item mb-2">
+          <a class="nav-link text-white d-flex align-items-center" href="/dashboard">
+            <i class="bi bi-house-door me-2"></i>Dashboard
+          </a>
+        </li>
+      <li class="nav-item mb-2">
+        <a class="nav-link text-white d-flex align-items-center" href="#" data-bs-toggle="collapse" data-bs-target="#userManagement" aria-expanded="false" aria-controls="userManagement">
+          <i class="bi bi-people me-2"></i><span class="nav-link-truncate">User Management</span> <i class="bi bi-chevron-right ms-auto chevron-icon"></i>
+        </a>
+        <div class="collapse" id="userManagement">
+          <ul class="nav flex-column ms-3">
+            <li class="nav-item">
+              <a class="nav-link text-white d-flex align-items-center" href="/form">
+                <i class="bi bi-person-plus me-2"></i>Add User
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white d-flex align-items-center" href="/users">
+                <i class="bi bi-list me-2"></i>View Users
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav-item mb-2">
+        <a class="nav-link text-white d-flex align-items-center" href="#" data-bs-toggle="collapse" data-bs-target="#contentManagement" aria-expanded="false" aria-controls="contentManagement">
+          <i class="bi bi-file-earmark-text me-2"></i><span class="nav-link-truncate">Content Management</span> <i class="bi bi-chevron-right ms-auto chevron-icon"></i>
+        </a>
+        <div class="collapse" id="contentManagement">
+          <ul class="nav flex-column ms-3">
+            <li class="nav-item">
+              <a class="nav-link text-white d-flex align-items-center" href="/pages">
+                <i class="bi bi-file-earmark me-2"></i>Pages
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white d-flex align-items-center" href="/posts">
+                <i class="bi bi-pencil-square me-2"></i>Posts
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white d-flex align-items-center" href="/media">
+                <i class="bi bi-images me-2"></i>Media
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <!-- Add more menu items as needed -->
+      </div>
+    </ul>
+  </div>
+</nav>
